@@ -1,0 +1,6 @@
+{
+  "name": "CareerGPS AI",
+  "description": "Production-ready CareerGPS AI featuring resume upload, career path planning, and skill gap visualization utilizing server-side Gemini parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
